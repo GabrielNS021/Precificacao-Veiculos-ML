@@ -1,22 +1,3 @@
-# ==============================================================================
-# Disciplina: Inteligência Artificial
-# Integrantes:
-# - Gabriel Neman Silva - 10403348 (Turma 7K)
-# - Nicolas Gonçalves - 10418047 (Turma 7K)
-# - Gabriel Pastorelli - 10419046 (Turma 7K)
-# - Nicolai Zeroshenko - 10417221 (Turma 7J)
-#
-# Síntese: Script de raspagem de dados Web Scraping utilizando Selenium e 
-# undetected_chromedriver. Coleta anúncios de Toyota Corolla Sedã em São Paulo 
-# a partir da plataforma Webmotors, extraindo preço, ano, versão e quilometragem
-# de forma automatizada e com bypass de sistemas anti-bot.
-#
-# Histórico de Alterações:
-# - 22/03/2026 | Gabriel Neman Silva | Criação da estrutura base e mapeamento HTML.
-# - 22/03/2026 | Nicolas Gonçalves   | Implementação do loop de paginação e bypass.
-# - 24/03/2026 | Grupo               | Revisão final da extração e formatação do cabeçalho.
-# ==============================================================================
-
 import time
 import re
 import pandas as pd
@@ -38,14 +19,7 @@ options.add_argument('--window-size=1920,1080')
 driver = uc.Chrome(options=options)
 
 # Abre a URL apenas UMA vez na página 1
-url = (
-    "https://www.webmotors.com.br/carros/sp-sao-paulo/toyota/corolla/carroceria.seda"
-    "?lkid=2243&tipoveiculo=carros"
-    "&localizacao=-23.5505199%2C-46.6333094x100km"
-    "&estadocidade=S%C3%A3o%20Paulo-sao-paulo"
-    "&marca1=TOYOTA&modelo1=COROLLA"
-    "&page=1&carroceria=Sed%C3%A3"
-)
+url = ("""INSIRA A URL AQUI""")
 driver.get(url)
 time.sleep(6)
 
